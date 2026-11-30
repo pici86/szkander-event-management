@@ -1,7 +1,7 @@
 
 name: Build Windows portable EXE
 
-on:
+"on":
   workflow_dispatch:
 
 permissions:
