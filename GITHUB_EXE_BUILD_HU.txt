@@ -1,0 +1,11 @@
+GITHUB – WINDOWS EXE KÉSZÍTÉSE
+
+1. A ZIP tartalmát csomagold ki. Ne a ZIP-fájlt töltsd fel egyetlen fájlként.
+2. Hozz létre egy GitHub repository-t.
+3. Töltsd fel a kicsomagolt mappa TARTALMÁT, beleértve a .github/workflows/build-windows.yml fájlt is.
+4. Nyisd meg az Actions fület.
+5. Válaszd a „Build Windows portable EXE” munkafolyamatot.
+6. Kattints a Run workflow gombra.
+7. Sikeres futás után nyisd meg a futás oldalát, és az Artifacts résznél töltsd le a Windows portable csomagot.
+
+A forráscsomag még nem maga az EXE. A fordítást a GitHub Windows gépe végzi el.

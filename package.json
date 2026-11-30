@@ -1,0 +1,42 @@
+{
+  "name": "szkander-event-management",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Egyesületfüggetlen, offline szkanderverseny-kezelő Windows alkalmazás",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:windows": "electron-builder --win portable"
+  },
+  "devDependencies": {
+    "electron": "^34.5.8",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "hu.szkander.eventmanagement",
+    "productName": "Szkander Event Management",
+    "asar": true,
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "Szkander-Event-Management-Portable-${version}.${ext}"
+    }
+  }
+}
